@@ -9,34 +9,36 @@
 
 [![Seats](https://img.shields.io/badge/Boardroom%20Seats-6-1d3557)](#the-6-boardroom-seats)
 [![Distilled Books](https://img.shields.io/badge/Distilled%20Books-67-9a6b1f)](#whats-inside)
-[![Architecture](https://img.shields.io/badge/Pattern-Progressive%20Disclosure-2a9d8f)](#how-it-works)
+[![Usage](https://img.shields.io/badge/Default-All%206%20Seats%20via%20%2Fboardroom-2a9d8f)](#how-it-works)
 
 ---
 
 ## Why This Exists
 
-When you make a high-stakes decision—*build vs. buy, monolith vs. microservices, cutting roadmap scope, or walking into a tense negotiation*—you don't want a lukewarm summary. You want **productive friction**: a CTO, a Strategist, an Ops Leader, a Negotiator, and a Red-Team Skeptic sitting around one table, forcing you to defend your assumptions.
+When you make a high-stakes decision—*build vs. buy, monolith vs. microservices, cutting roadmap scope, or walking into a tense negotiation*—you don't want a lukewarm summary. You want **productive friction**: a Strategist, CTO, Ops Leader, Negotiator, Systems Thinker, and Psychologist sitting around one table, forcing you to defend your assumptions.
 
-**The Boardroom** turns a library of **67 distilled books** into an executable agent skill ([`.agents/skills/boardroom/SKILL.md`](.agents/skills/boardroom/SKILL.md)) that loads *only* the sharpest 2–5 frameworks for the decision in front of you.
+**The Boardroom** turns a library of **67 distilled books** into an executable agent skill ([`.agents/skills/boardroom/SKILL.md`](.agents/skills/boardroom/SKILL.md)). Just type `/boardroom` and **all 6 seats convene automatically**—no seat flags or configuration required.
 
 ### What It Is — And What It Isn't
-- **It IS** a structured decision council that routes your prompt to domain index maps, surfaces real cross-discipline trade-offs, and hits you with the exact *Boardroom Challenge Questions* you've been avoiding.
-- **It is NOT** a 500,000-token RAG dump or a generic book-summary blog. Every distilled file is stripped down to core theses, mental models, anti-patterns, and sharp interrogation prompts.
+- **It IS** an all-hands 6-seat decision council where every seat checks its domain index, pulls its 1–2 sharpest books for your dilemma, and hits you with the exact *Boardroom Challenge Questions* you've been avoiding.
+- **It is NOT** a 500,000-token dump of every book or a generic summary blog. Every distilled file is stripped down to core theses, mental models, anti-patterns, and sharp interrogation prompts.
 
 ---
 
-## What Happens When You Convene It
+## What Happens When You Type `/boardroom`
 
-Suppose you ask: *"Should we break our monolith into microservices and build a custom multi-agent framework in-house?"*
+Suppose you ask: *"/boardroom Should we break our monolith into microservices and build a custom multi-agent framework in-house?"*
 
-Instead of one bland paragraph of "it depends," **The Boardroom** convenes 4 seats and forces them to clash:
+Instead of one bland paragraph of "it depends," **all 6 seats** chime in from their sharpest books:
 
 | Seat | Book Pulled | What They Challenge You With |
 | :--- | :--- | :--- |
-| **`/cto`** | *Learning Domain-Driven Design* | *"Is this a Core Subdomain differentiator, or a Supporting/Generic problem we should buy instead of over-engineering?"* |
-| **`/strategist`** | *Playing to Win* | *"What are you explicitly choosing **NOT** to do so you actually win where you play?"* |
-| **`/systems`** | *Essentialism* + *Antifragile* | *"If this isn't a 9/10 opportunity, why isn't it a clear no? Where does complexity make us fragile?"* |
-| **`/mindset`** | *The Art of Thinking Clearly* | *"Assume this failed 12 months from now. Did Sunk Cost or Resume-Driven Architecture kill it?"* |
+| **Strategist & CFO** | *Playing to Win* | *"What are you explicitly choosing **NOT** to do so you actually win where you play?"* |
+| **CTO & Architect** | *Learning Domain-Driven Design* | *"Is this a Core Subdomain differentiator, or a Supporting/Generic problem we should buy instead of over-engineering?"* |
+| **Leader & Ops** | *Extreme Ownership* | *"Are team ownership boundaries clear enough that this won't turn into cross-team finger-pointing?"* |
+| **Comms & Negotiator** | *Pre-Suasion* | *"Before pitching this rewrite, have you aligned stakeholders on the cost of inaction first?"* |
+| **Systems & Mastery** | *Essentialism* + *Antifragile* | *"If this isn't a 9/10 opportunity, why isn't it a clear no? Where does added complexity make us fragile?"* |
+| **Mindset & Psych** | *The Art of Thinking Clearly* | *"Assume this failed 12 months from now. Did Sunk Cost or Resume-Driven Architecture kill it?"* |
 
 ---
 
@@ -48,17 +50,18 @@ Instead of one bland paragraph of "it depends," **The Boardroom** convenes 4 sea
    cd boardroom
    ```
 2. **Open in your AI agent** (built for [Antigravity](https://antigravity.google) auto-discovery via `.agents/skills/boardroom/SKILL.md`, and works with any agent that reads `SKILL.md` / Markdown instructions).
-3. **Convene the council** with a real decision:
+3. **Just run `/boardroom`** on any real decision—all 6 seats join automatically:
    ```text
-   Use /boardroom (/strategist, /cto, /systems, /mindset) to pressure-test this RFC before tomorrow's review.
+   /boardroom Pressure-test this RFC before tomorrow's review.
    ```
+   *(Optional: if you ever want just one angle, you can narrow it—e.g. `/boardroom /comms`.)*
 4. **Browse the visual cheat sheet** by opening [`boardroom-guide.html`](boardroom-guide.html) in your browser for an interactive 1-pager of all 6 seats, 67 books, and copy-paste prompts.
 
 ---
 
 ## The 6 Boardroom Seats
 
-| Seat | Lenses | Books | Domain Index |
+| Seat | Optional Tags | Books | Domain Index |
 | :--- | :--- | :---: | :--- |
 | **Strategist & CFO** | `/strategist`, `/cfo` | 7 | [`_INDEX_business_strategy_innovation.md`](_boardroom_distilled/business_strategy_innovation/_INDEX_business_strategy_innovation.md) |
 | **CTO & Architect** | `/cto`, `/architect` | 16 | [`_INDEX_cto_architect.md`](_boardroom_distilled/cto_architect/_INDEX_cto_architect.md) |
@@ -72,31 +75,20 @@ Instead of one bland paragraph of "it depends," **The Boardroom** convenes 4 sea
 ## How It Works
 
 ```text
-Your Prompt
+/boardroom <your question, RFC, pitch, or dilemma>
    │
    ▼
-1. Classify Mode ──► Full Council (2–4 seats) | Specialist Lens (1 seat) | Pre-Mortem Audit
+1. Scan 6 Index Maps ─► Each seat checks its _INDEX_*.md routing table
    │
    ▼
-2. Route via Index ─► Reads only the matching _INDEX_*.md routing table(s)
+2. Pull 1–2 Books/Seat► Loads only the sharpest 6–12 distilled files (keeps context crisp)
    │
    ▼
-3. Selective Load ──► Opens 2–5 highest-leverage distilled books (keeps context lean)
+3. 6-Seat Deliberation► Surfaces seat-vs-seat tensions, anti-patterns & challenge questions
    │
    ▼
-4. Deliberate ──────► Surfaces seat-vs-seat tensions, anti-patterns & challenge questions
-   │
-   ▼
-5. Boardroom Readout► Sources Cited · Core Diagnosis · Tensions · Questions · Next Moves
+4. Boardroom Readout  ► All 6 Seats · Key Tensions · Challenge Questions · Next Moves
 ```
-
-### Three Ways to Use It
-- **Full Boardroom Council** — Major bets, architecture shifts, org design, build-vs-buy.
-  > *"Convene the boardroom (`/strategist`, `/cto`, `/cfo`, `/mindset`) to evaluate our 2027 AI platform roadmap."*
-- **Specialist Lens** — Focused tactical prep inside one domain.
-  > *"Use the boardroom `/comms` and `/negotiator` lens to sharpen this vendor renewal counter-offer."*
-- **Pre-Mortem & Red-Team Audit** — Stress-test an existing doc, pitch, or OKR plan before shipping.
-  > *"Run a boardroom pre-mortem on `proposal.md`—flag anti-patterns, biases, and blind spots."*
 
 ---
 
@@ -105,7 +97,7 @@ Your Prompt
 ```text
 boardroom/
 ├── .agents/skills/boardroom/
-│   └── SKILL.md                  # Skill orchestration, seat routing & readout spec
+│   └── SKILL.md                  # Skill orchestration, 6-seat routing & readout spec
 ├── _boardroom_distilled/         # 67 distilled books + 6 domain _INDEX_*.md maps
 │   ├── business_strategy_innovation/
 │   ├── communication_persuasion/
@@ -113,6 +105,8 @@ boardroom/
 │   ├── leadership_management/
 │   ├── productivity_learning_self_improvement/
 │   └── psychology_mindset/
+├── assets/
+│   └── boardroom-banner.svg      # Custom SVG hero banner
 ├── boardroom-guide.html          # Standalone interactive 1-pager (offline + print-ready)
 └── README.md
 ```
@@ -121,6 +115,6 @@ boardroom/
 
 ## Grounding Rules Built Into the Skill
 
-1. **Zero Hallucinated Citations** — The council may only cite books and frameworks it actually opened from `_boardroom_distilled/` during that session.
-2. **Productive Conflict Over Consensus** — Multiple seats must actively challenge each other (*Build vs. Focus*, *Speed vs. Fragility*, *Logic vs. Room Dynamics*).
+1. **Zero Hallucinated Citations** — Each seat may only cite books and frameworks it actually opened from `_boardroom_distilled/` during that session.
+2. **Productive Conflict Over Consensus** — Seats actively challenge each other (*Build vs. Focus*, *Speed vs. Fragility*, *Logic vs. Room Dynamics*).
 3. **Action Over Abstract Theory** — Every session ends with concrete next moves, scope cuts, or cheap assumption tests.

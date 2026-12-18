@@ -433,35 +433,35 @@
       <div class="stats">
         <div class="stat"><strong>6</strong><span>Seats</span></div>
         <div class="stat"><strong>67</strong><span>Books</span></div>
-        <div class="stat"><strong>3</strong><span>Modes</span></div>
+        <div class="stat"><strong>1</strong><span>Command</span></div>
       </div>
     </header>
 
     <section class="section">
       <div class="section-head">
-        <h2>How It Works (Progressive Disclosure)</h2>
-        <span>Never loads all 67 books at once—only the highest-leverage lenses</span>
+        <h2>How It Works (All 6 Seats by Default)</h2>
+        <span>Just invoke <code>/boardroom</code>—no seat flags or modes required</span>
       </div>
       <div class="steps">
         <article class="step">
           <span class="step-num">Step 1</span>
-          <h3>Classify the Mode</h3>
-          <p>Pick <strong>Full Council</strong> (2–4 seats), <strong>Specialist Lens</strong> (1 seat), or <strong>Pre-Mortem &amp; Red-Team Audit</strong>.</p>
+          <h3>Ask <code>/boardroom</code></h3>
+          <p>Bring any strategy bet, RFC, pitch, or dilemma. All <strong>6 seats</strong> convene automatically around the table.</p>
         </article>
         <article class="step">
           <span class="step-num">Step 2</span>
-          <h3>Route via Index Maps</h3>
-          <p>Open only the matching domain <code>_INDEX_*.md</code> routing table to pinpoint exact books for your scenario.</p>
+          <h3>Scan the 6 Index Maps</h3>
+          <p>Each seat checks its lightweight <code>_INDEX_*.md</code> map to pick the sharpest frameworks for your question.</p>
         </article>
         <article class="step">
           <span class="step-num">Step 3</span>
-          <h3>Load 2–5 Books</h3>
-          <p>Read the distilled rules, anti-patterns, and challenge questions from those few files directly.</p>
+          <h3>Pull 1–2 Books / Seat</h3>
+          <p>Reads the 1–2 best-fit distilled books per seat so every voice is grounded without flooding context.</p>
         </article>
         <article class="step">
           <span class="step-num">Step 4</span>
-          <h3>Deliberate &amp; Readout</h3>
-          <p>Surface cross-seat tensions, pose sharp challenge questions, and output prioritized next moves.</p>
+          <h3>6-Seat Readout</h3>
+          <p>Delivers every seat's take, surfaces real trade-offs, asks challenge questions, and gives concrete next moves.</p>
         </article>
       </div>
     </section>
@@ -628,42 +628,42 @@
     <section class="two-col">
       <div class="card">
         <div class="section-head" style="margin-bottom: 12px;">
-          <h2>3 Ways to Invoke It (Ready-to-Use Prompts)</h2>
+          <h2>Ready-to-Use Prompts</h2>
           <span>Click Copy and paste in chat</span>
         </div>
 
         <div class="mode">
           <div class="mode-head">
-            <strong>1. Full Boardroom Council</strong>
-            <span class="mode-badge">2–4 Contrasting Seats</span>
+            <strong>1. Default: Full 6-Seat Council</strong>
+            <span class="mode-badge">All 6 Seats Automatic</span>
           </div>
-          <p>Best for strategy bets, build-vs-buy, org design, and multi-quarter roadmaps.</p>
+          <p>Just use <code>/boardroom</code> on any major decision—all 6 seats weigh in automatically.</p>
           <div class="prompt-row">
-            <span>Convene the boardroom (/strategist, /cto, /systems, /mindset) to evaluate whether we should build our own AI agent platform or buy SaaS.</span>
+            <span>/boardroom Should we build our own AI agent platform in-house or buy SaaS?</span>
             <button class="copy-btn" type="button">Copy</button>
           </div>
         </div>
 
         <div class="mode">
           <div class="mode-head">
-            <strong>2. Specialist Lens</strong>
-            <span class="mode-badge">Single Domain Focus</span>
+            <strong>2. Full-Table RFC / Pitch Pre-Mortem</strong>
+            <span class="mode-badge">All 6 Seats Automatic</span>
           </div>
-          <p>Best for targeted execution: negotiation prep, pitch framing, architecture review, or coaching.</p>
+          <p>Stress-test a proposal, Q1 OKR plan, or keynote before sharing it with leadership.</p>
           <div class="prompt-row">
-            <span>Use the boardroom /comms and /negotiator lens to sharpen this executive pitch and prepare responses to budget pushback.</span>
+            <span>/boardroom Pressure-test this RFC—surface blind spots, cognitive biases, org friction, and sharp challenge questions.</span>
             <button class="copy-btn" type="button">Copy</button>
           </div>
         </div>
 
         <div class="mode">
           <div class="mode-head">
-            <strong>3. Pre-Mortem &amp; Red-Team Audit</strong>
-            <span class="mode-badge">Bias &amp; Anti-Pattern Check</span>
+            <strong>3. Optional: Single-Seat Focus</strong>
+            <span class="mode-badge">Only If You Want 1 Lens</span>
           </div>
-          <p>Best for stress-testing an RFC, Q1 OKRs, or vendor claim before committing resources.</p>
+          <p>Add a seat tag only when you want to zoom into one specific angle.</p>
           <div class="prompt-row">
-            <span>Run a boardroom pre-mortem on this RFC—surface anti-patterns, cognitive biases, second-order risks, and challenge questions.</span>
+            <span>/boardroom /comms Sharpen this executive pitch and prepare responses to budget pushback.</span>
             <button class="copy-btn" type="button">Copy</button>
           </div>
         </div>
@@ -675,10 +675,9 @@
           <span>Standard Readout Structure</span>
         </div>
         <ol class="readout-list">
-          <li><strong>Seats Convened &amp; Sources Read</strong> — exact books cited from <code>_boardroom_distilled/</code>.</li>
-          <li><strong>Core Diagnosis</strong> — what your situation looks like through those lenses &amp; anti-patterns spotted.</li>
-          <li><strong>Key Tensions &amp; Trade-Offs</strong> — where seats disagree to force an explicit choice.</li>
-          <li><strong>Boardroom Challenge Questions</strong> — 3–5 sharp questions from the books to answer before acting.</li>
+          <li><strong>Table Readout (All 6 Seats)</strong> — headline take and exact book(s) cited from each seat.</li>
+          <li><strong>Key Tensions &amp; Trade-Offs</strong> — where the seats disagree to force an explicit choice.</li>
+          <li><strong>Boardroom Challenge Questions</strong> — 4–6 sharp questions from the books to answer before acting.</li>
           <li><strong>Recommended Next Moves</strong> — cheapest assumption tests, scope cuts, boundaries, or framing moves.</li>
         </ol>
 

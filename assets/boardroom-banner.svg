@@ -64,9 +64,9 @@
       <text x="144" y="27" fill="#f3d28f" font-family="Georgia, serif" font-size="20" font-weight="700">67</text>
       <text x="176" y="26" fill="#cfd5de" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">BOOKS</text>
 
-      <rect x="276" y="0" width="224" height="44" rx="8" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1" />
-      <text x="292" y="27" fill="#f3d28f" font-family="Georgia, serif" font-size="20" font-weight="700">3</text>
-      <text x="314" y="26" fill="#cfd5de" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">DELIBERATION MODES</text>
+      <rect x="276" y="0" width="132" height="44" rx="8" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1" />
+      <text x="292" y="27" fill="#f3d28f" font-family="Georgia, serif" font-size="20" font-weight="700">1</text>
+      <text x="312" y="26" fill="#cfd5de" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">COMMAND</text>
     </g>
   </g>
 
