@@ -118,9 +118,9 @@
     <circle cx="833" cy="256" r="4.5" fill="#f3d28f" />
     <text x="810" y="260" text-anchor="end" fill="#f6f4ef" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">/systems</text>
 
-    <!-- 6. Top-Left: /redteam -->
+    <!-- 6. Top-Left: /mindset -->
     <circle cx="833" cy="144" r="13" fill="#141c28" stroke="url(#brassStroke)" stroke-width="2" />
     <circle cx="833" cy="144" r="4.5" fill="#f3d28f" />
-    <text x="810" y="148" text-anchor="end" fill="#f6f4ef" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">/redteam</text>
+    <text x="810" y="148" text-anchor="end" fill="#f6f4ef" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">/mindset</text>
   </g>
 </svg>

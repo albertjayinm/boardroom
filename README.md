@@ -36,7 +36,7 @@ Instead of one bland paragraph of "it depends," **The Boardroom** convenes 4 sea
 | **`/cto`** | *Learning Domain-Driven Design* | *"Is this a Core Subdomain differentiator, or a Supporting/Generic problem we should buy instead of over-engineering?"* |
 | **`/strategist`** | *Playing to Win* | *"What are you explicitly choosing **NOT** to do so you actually win where you play?"* |
 | **`/systems`** | *Essentialism* + *Antifragile* | *"If this isn't a 9/10 opportunity, why isn't it a clear no? Where does complexity make us fragile?"* |
-| **`/redteam`** | *The Art of Thinking Clearly* | *"Assume this failed 12 months from now. Did Sunk Cost or Resume-Driven Architecture kill it?"* |
+| **`/mindset`** | *The Art of Thinking Clearly* | *"Assume this failed 12 months from now. Did Sunk Cost or Resume-Driven Architecture kill it?"* |
 
 ---
 
@@ -50,7 +50,7 @@ Instead of one bland paragraph of "it depends," **The Boardroom** convenes 4 sea
 2. **Open in your AI agent** (built for [Antigravity](https://antigravity.google) auto-discovery via `.agents/skills/boardroom/SKILL.md`, and works with any agent that reads `SKILL.md` / Markdown instructions).
 3. **Convene the council** with a real decision:
    ```text
-   Use /boardroom (/strategist, /cto, /systems, /redteam) to pressure-test this RFC before tomorrow's review.
+   Use /boardroom (/strategist, /cto, /systems, /mindset) to pressure-test this RFC before tomorrow's review.
    ```
 4. **Browse the visual cheat sheet** by opening [`boardroom-guide.html`](boardroom-guide.html) in your browser for an interactive 1-pager of all 6 seats, 67 books, and copy-paste prompts.
 
@@ -64,8 +64,8 @@ Instead of one bland paragraph of "it depends," **The Boardroom** convenes 4 sea
 | **CTO & Architect** | `/cto`, `/architect` | 16 | [`_INDEX_cto_architect.md`](_boardroom_distilled/cto_architect/_INDEX_cto_architect.md) |
 | **Leader & Ops** | `/leader`, `/ops` | 9 | [`_INDEX_leadership_management.md`](_boardroom_distilled/leadership_management/_INDEX_leadership_management.md) |
 | **Comms & Negotiator** | `/comms`, `/negotiator` | 7 | [`_INDEX_communication_persuasion.md`](_boardroom_distilled/communication_persuasion/_INDEX_communication_persuasion.md) |
-| **Systems & Execution** | `/systems`, `/craft` | 16 | [`_INDEX_productivity_learning_self_improvement.md`](_boardroom_distilled/productivity_learning_self_improvement/_INDEX_productivity_learning_self_improvement.md) |
-| **Mindset & Red Team** | `/mindset`, `/redteam` | 12 | [`_INDEX_psychology_mindset.md`](_boardroom_distilled/psychology_mindset/_INDEX_psychology_mindset.md) |
+| **Systems & Mastery** | `/systems`, `/mastery` | 16 | [`_INDEX_productivity_learning_self_improvement.md`](_boardroom_distilled/productivity_learning_self_improvement/_INDEX_productivity_learning_self_improvement.md) |
+| **Mindset & Psych** | `/mindset`, `/psych` | 12 | [`_INDEX_psychology_mindset.md`](_boardroom_distilled/psychology_mindset/_INDEX_psychology_mindset.md) |
 
 ---
 
@@ -92,7 +92,7 @@ Your Prompt
 
 ### Three Ways to Use It
 - **Full Boardroom Council** — Major bets, architecture shifts, org design, build-vs-buy.
-  > *"Convene the boardroom (`/strategist`, `/cto`, `/cfo`, `/redteam`) to evaluate our 2027 AI platform roadmap."*
+  > *"Convene the boardroom (`/strategist`, `/cto`, `/cfo`, `/mindset`) to evaluate our 2027 AI platform roadmap."*
 - **Specialist Lens** — Focused tactical prep inside one domain.
   > *"Use the boardroom `/comms` and `/negotiator` lens to sharpen this vendor renewal counter-offer."*
 - **Pre-Mortem & Red-Team Audit** — Stress-test an existing doc, pitch, or OKR plan before shipping.
