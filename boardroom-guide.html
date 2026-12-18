@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Boardroom — 1-Pager Guide</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --surface-muted: #efece4;
+      --ink: #171a1f;
+      --ink-muted: #545b66;
+      --border: #ddd7ca;
+      --accent: #1d3557;
+      --accent-soft: #e8eef5;
+      --gold: #9a6b1f;
+      --gold-soft: #f7efe0;
+      --radius: 10px;
+      --shadow: 0 1px 3px rgba(23, 26, 31, 0.06);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 20px 44px;
+    }
+
+    /* Header */
+    .hero {
+      background: var(--ink);
+      color: #f8f7f3;
+      border-radius: 14px;
+      padding: 26px 28px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 20px;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #d4b06a;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 30px;
+      line-height: 1.15;
+      font-weight: 700;
+    }
+
+    .hero p {
+      margin: 0;
+      color: #cfd5de;
+      font-size: 14.5px;
+      max-width: 68ch;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(74px, 1fr));
+      gap: 10px;
+    }
+
+    .stat {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 10px 12px;
+      text-align: center;
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 20px;
+      line-height: 1.1;
+      color: #f3d28f;
+    }
+
+    .stat span {
+      font-size: 11px;
+      color: #cfd5de;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    /* Section Headings */
+    .section {
+      margin-bottom: 20px;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-size: 15px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+
+    .section-head span {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    /* 4-Step Workflow */
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    .step {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 15px;
+      box-shadow: var(--shadow);
+    }
+
+    .step-num {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--gold);
+      background: var(--gold-soft);
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-bottom: 7px;
+    }
+
+    .step h3 {
+      margin: 0 0 5px;
+      font-size: 14.5px;
+    }
+
+    .step p {
+      margin: 0;
+      font-size: 12.8px;
+      color: var(--ink-muted);
+    }
+
+    /* Seats Grid */
+    .seats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .seat {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 15px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .seat-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .seat h3 {
+      margin: 0;
+      font-size: 15px;
+    }
+
+    .seat-tags {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 2px 7px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    .seat-desc {
+      margin: 0;
+      font-size: 12.8px;
+      color: var(--ink-muted);
+    }
+
+    .seat-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      padding-top: 4px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .seat-meta code {
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    .toggle-books {
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 3px 8px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--accent);
+      cursor: pointer;
+    }
+
+    .toggle-books:hover {
+      background: var(--accent-soft);
+    }
+
+    .book-list {
+      margin: 4px 0 0;
+      padding-left: 16px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      display: none;
+    }
+
+    .book-list.open {
+      display: block;
+    }
+
+    /* Two-column lower section */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 17px;
+      box-shadow: var(--shadow);
+    }
+
+    .mode {
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #fcfbf8;
+      margin-bottom: 10px;
+    }
+
+    .mode:last-child { margin-bottom: 0; }
+
+    .mode-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .mode-head strong {
+      font-size: 13.5px;
+    }
+
+    .mode-badge {
+      font-size: 11px;
+      color: var(--gold);
+      background: var(--gold-soft);
+      padding: 1px 7px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .mode p {
+      margin: 0 0 7px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .prompt-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: var(--surface-muted);
+      border-radius: 6px;
+      padding: 6px 9px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11.5px;
+    }
+
+    .copy-btn {
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 5px;
+      padding: 3px 8px;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .copy-btn:hover { background: var(--accent-soft); }
+
+    .readout-list {
+      margin: 0 0 14px;
+      padding-left: 18px;
+      font-size: 13px;
+    }
+
+    .readout-list li { margin-bottom: 5px; }
+
+    .tension-box {
+      background: var(--surface-muted);
+      border-radius: 8px;
+      padding: 11px 13px;
+      font-size: 12.5px;
+    }
+
+    .tension-box h4 {
+      margin: 0 0 6px;
+      font-size: 12.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+    }
+
+    .tension-box ul {
+      margin: 0;
+      padding-left: 16px;
+      color: var(--ink-muted);
+    }
+
+    .tension-box li { margin-bottom: 4px; }
+
+    /* Footer */
+    .footer {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .footer code {
+      background: var(--surface-muted);
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: var(--ink);
+      font-size: 11.5px;
+    }
+
+    .expand-all {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .expand-all:hover { background: var(--accent-soft); }
+
+    @media (max-width: 920px) {
+      .hero { grid-template-columns: 1fr; }
+      .steps { grid-template-columns: repeat(2, 1fr); }
+      .seats { grid-template-columns: repeat(2, 1fr); }
+      .two-col { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 580px) {
+      .steps, .seats { grid-template-columns: 1fr; }
+    }
+
+    @media print {
+      body { background: #fff; }
+      .page { padding: 0; max-width: 100%; }
+      .copy-btn, .toggle-books, .expand-all { display: none; }
+      .book-list { display: none !important; }
+      .hero { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div>
+        <div class="eyebrow">Workspace Skill · Quick Reference</div>
+        <h1>The Boardroom</h1>
+        <p>
+          An executive decision council backed by <strong>67 distilled books</strong> in
+          <code>_boardroom_distilled/</code>. Convene contrasting lenses—not generic advice—to
+          pressure-test strategy, architecture, org design, pitches, and high-stakes trade-offs.
+        </p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>6</strong><span>Seats</span></div>
+        <div class="stat"><strong>67</strong><span>Books</span></div>
+        <div class="stat"><strong>3</strong><span>Modes</span></div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>How It Works (Progressive Disclosure)</h2>
+        <span>Never loads all 67 books at once—only the highest-leverage lenses</span>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <span class="step-num">Step 1</span>
+          <h3>Classify the Mode</h3>
+          <p>Pick <strong>Full Council</strong> (2–4 seats), <strong>Specialist Lens</strong> (1 seat), or <strong>Pre-Mortem &amp; Red-Team Audit</strong>.</p>
+        </article>
+        <article class="step">
+          <span class="step-num">Step 2</span>
+          <h3>Route via Index Maps</h3>
+          <p>Open only the matching domain <code>_INDEX_*.md</code> routing table to pinpoint exact books for your scenario.</p>
+        </article>
+        <article class="step">
+          <span class="step-num">Step 3</span>
+          <h3>Load 2–5 Books</h3>
+          <p>Read the distilled rules, anti-patterns, and challenge questions from those few files directly.</p>
+        </article>
+        <article class="step">
+          <span class="step-num">Step 4</span>
+          <h3>Deliberate &amp; Readout</h3>
+          <p>Surface cross-seat tensions, pose sharp challenge questions, and output prioritized next moves.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>The 6 Boardroom Seats</h2>
+        <button class="expand-all" id="toggleAllBtn" type="button">Show all 67 books</button>
+      </div>
+      <div class="seats">
+        <article class="seat">
+          <div class="seat-top">
+            <h3>Strategist &amp; CFO</h3>
+            <span class="seat-tags">/strategist · /cfo</span>
+          </div>
+          <p class="seat-desc">Where to Play / How to Win, strategic trade-offs, truth-seeking, innovation ROI, unit economics, margin of safety, and workshops.</p>
+          <div class="seat-meta">
+            <code>business_strategy_innovation/ · 7 books</code>
+            <button class="toggle-books" type="button">Books</button>
+          </div>
+          <ol class="book-list">
+            <li>Playing to Win</li>
+            <li>Start With Why</li>
+            <li>Principles: Life and Work</li>
+            <li>Innovation and Entrepreneurship</li>
+            <li>The Personal MBA</li>
+            <li>The Psychology of Money</li>
+            <li>Liberating Structures &amp; Workshops</li>
+          </ol>
+        </article>
+
+        <article class="seat">
+          <div class="seat-top">
+            <h3>CTO &amp; Architect</h3>
+            <span class="seat-tags">/cto · /architect</span>
+          </div>
+          <p class="seat-desc">Architecture styles, DDD &amp; Build-vs-Buy, databases &amp; scaling, GenAI/RAG/MLOps, agentic AI, Team Topologies, security, and data platforms.</p>
+          <div class="seat-meta">
+            <code>cto_architect/ · 16 books</code>
+            <button class="toggle-books" type="button">Books</button>
+          </div>
+          <ol class="book-list">
+            <li>Fundamentals of Software Architecture (2E)</li>
+            <li>Software Architecture: The Hard Parts</li>
+            <li>A Philosophy of Software Design</li>
+            <li>Learning Domain-Driven Design</li>
+            <li>Designing Data-Intensive Applications</li>
+            <li>AI Engineering</li>
+            <li>Designing Machine Learning Systems</li>
+            <li>LLM Engineer's Handbook</li>
+            <li>Systems Thinking for Agentic AI</li>
+            <li>Building Agentic AI Systems</li>
+            <li>Team Topologies</li>
+            <li>Organization Dynamics with Team Topologies</li>
+            <li>Building Secure and Reliable Systems</li>
+            <li>The Big Book of Data Engineering</li>
+            <li>The Data Engineering Cookbook</li>
+            <li>Becoming a Data Head</li>
+          </ol>
+        </article>
+
+        <article class="seat">
+          <div class="seat-top">
+            <h3>Leader &amp; Ops</h3>
+            <span class="seat-tags">/leader · /ops</span>
+          </div>
+          <p class="seat-desc">Extreme ownership, systemic learning, 4DX &amp; execution discipline, coaching via inquiry, Radical Candor, psychological safety, and executive focus.</p>
+          <div class="seat-meta">
+            <code>leadership_management/ · 9 books</code>
+            <button class="toggle-books" type="button">Books</button>
+          </div>
+          <ol class="book-list">
+            <li>Extreme Ownership</li>
+            <li>The Fifth Discipline</li>
+            <li>The 4 Disciplines of Execution</li>
+            <li>Execution</li>
+            <li>Leading with Questions &amp; Humble Inquiry</li>
+            <li>Radical Candor</li>
+            <li>The Culture Code &amp; Leaders Eat Last</li>
+            <li>Peter Drucker Essentials</li>
+            <li>Surrounded by Idiots</li>
+          </ol>
+        </article>
+
+        <article class="seat">
+          <div class="seat-top">
+            <h3>Comms &amp; Negotiator</h3>
+            <span class="seat-tags">/comms · /negotiator</span>
+          </div>
+          <p class="seat-desc">Pre-suasion &amp; agenda framing, tough negotiations &amp; BATNA, crucial conversations, sticky messaging, word choice, and clean closes.</p>
+          <div class="seat-meta">
+            <code>communication_persuasion/ · 7 books</code>
+            <button class="toggle-books" type="button">Books</button>
+          </div>
+          <ol class="book-list">
+            <li>Pre-Suasion</li>
+            <li>Never Split the Difference</li>
+            <li>Crucial Conversations</li>
+            <li>Getting to Yes</li>
+            <li>Made to Stick</li>
+            <li>Magic Words</li>
+            <li>Exactly What to Say</li>
+          </ol>
+        </article>
+
+        <article class="seat">
+          <div class="seat-top">
+            <h3>Systems &amp; Execution</h3>
+            <span class="seat-tags">/systems · /craft</span>
+          </div>
+          <p class="seat-desc">Stocks, flows &amp; leverage points, inversion &amp; second-order thinking, Antifragile risk, Essentialism scope cutting, 12-week sprints, and mastery.</p>
+          <div class="seat-meta">
+            <code>productivity_learning_self_improvement/ · 16 books</code>
+            <button class="toggle-books" type="button">Books</button>
+          </div>
+          <ol class="book-list">
+            <li>Thinking in Systems</li>
+            <li>Make It Stick</li>
+            <li>Atomic Habits</li>
+            <li>Peak</li>
+            <li>The Great Mental Models (Vol. 1)</li>
+            <li>Mental Models (30 Thinking Tools)</li>
+            <li>Essentialism</li>
+            <li>Effortless</li>
+            <li>The 12 Week Year</li>
+            <li>So Good They Can't Ignore You</li>
+            <li>Drive</li>
+            <li>Antifragile</li>
+            <li>Ego Is the Enemy</li>
+            <li>Moonwalking with Einstein</li>
+            <li>Limitless</li>
+            <li>Becoming Bulletproof</li>
+          </ol>
+        </article>
+
+        <article class="seat">
+          <div class="seat-top">
+            <h3>Mindset &amp; Red Team</h3>
+            <span class="seat-tags">/mindset · /redteam</span>
+          </div>
+          <p class="seat-desc">Cognitive bias audits &amp; pre-mortems, Flow &amp; Optimal state, stress regulation, emotional intelligence, presence, politics, and defensive awareness.</p>
+          <div class="seat-meta">
+            <code>psychology_mindset/ · 12 books</code>
+            <button class="toggle-books" type="button">Books</button>
+          </div>
+          <ol class="book-list">
+            <li>Flow</li>
+            <li>Mindset</li>
+            <li>Emotional Intelligence (10th Ed.)</li>
+            <li>Optimal</li>
+            <li>Grit</li>
+            <li>The Art of Thinking Clearly</li>
+            <li>The Stress-Proof Brain</li>
+            <li>Presence</li>
+            <li>Getting to Yes with Yourself</li>
+            <li>The Laws of Human Nature</li>
+            <li>The Silva Mind Control Method</li>
+            <li>Dark Psychology Secret</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <section class="two-col">
+      <div class="card">
+        <div class="section-head" style="margin-bottom: 12px;">
+          <h2>3 Ways to Invoke It (Ready-to-Use Prompts)</h2>
+          <span>Click Copy and paste in chat</span>
+        </div>
+
+        <div class="mode">
+          <div class="mode-head">
+            <strong>1. Full Boardroom Council</strong>
+            <span class="mode-badge">2–4 Contrasting Seats</span>
+          </div>
+          <p>Best for strategy bets, build-vs-buy, org design, and multi-quarter roadmaps.</p>
+          <div class="prompt-row">
+            <span>Convene the boardroom (/strategist, /cto, /systems, /redteam) to evaluate whether we should build our own AI agent platform or buy SaaS.</span>
+            <button class="copy-btn" type="button">Copy</button>
+          </div>
+        </div>
+
+        <div class="mode">
+          <div class="mode-head">
+            <strong>2. Specialist Lens</strong>
+            <span class="mode-badge">Single Domain Focus</span>
+          </div>
+          <p>Best for targeted execution: negotiation prep, pitch framing, architecture review, or coaching.</p>
+          <div class="prompt-row">
+            <span>Use the boardroom /comms and /negotiator lens to sharpen this executive pitch and prepare responses to budget pushback.</span>
+            <button class="copy-btn" type="button">Copy</button>
+          </div>
+        </div>
+
+        <div class="mode">
+          <div class="mode-head">
+            <strong>3. Pre-Mortem &amp; Red-Team Audit</strong>
+            <span class="mode-badge">Bias &amp; Anti-Pattern Check</span>
+          </div>
+          <p>Best for stress-testing an RFC, Q1 OKRs, or vendor claim before committing resources.</p>
+          <div class="prompt-row">
+            <span>Run a boardroom pre-mortem on this RFC—surface anti-patterns, cognitive biases, second-order risks, and challenge questions.</span>
+            <button class="copy-btn" type="button">Copy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-head" style="margin-bottom: 12px;">
+          <h2>What You Get Back</h2>
+          <span>Standard Readout Structure</span>
+        </div>
+        <ol class="readout-list">
+          <li><strong>Seats Convened &amp; Sources Read</strong> — exact books cited from <code>_boardroom_distilled/</code>.</li>
+          <li><strong>Core Diagnosis</strong> — what your situation looks like through those lenses &amp; anti-patterns spotted.</li>
+          <li><strong>Key Tensions &amp; Trade-Offs</strong> — where seats disagree to force an explicit choice.</li>
+          <li><strong>Boardroom Challenge Questions</strong> — 3–5 sharp questions from the books to answer before acting.</li>
+          <li><strong>Recommended Next Moves</strong> — cheapest assumption tests, scope cuts, boundaries, or framing moves.</li>
+        </ol>
+
+        <div class="tension-box">
+          <h4>Core Tensions the Council Surfaces</h4>
+          <ul>
+            <li><strong>Build vs. Focus:</strong> <code>/cto</code> core domains vs. <code>/strategist</code> Where-NOT-to-Play &amp; <em>Essentialism</em>.</li>
+            <li><strong>Speed vs. Fragility:</strong> <code>/leader</code> urgency vs. <code>/systems</code> delays &amp; <code>/cto</code> blast radius.</li>
+            <li><strong>Logic vs. Room Dynamics:</strong> <code>/cfo</code> data rigor vs. <code>/comms</code> framing &amp; <code>/mindset</code> biases.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>
+        <strong>Workspace Layout:</strong>
+        Skill at <code>.agents/skills/boardroom/SKILL.md</code> · Knowledge base at <code>_boardroom_distilled/</code> (67 books + 6 <code>_INDEX_*.md</code> maps)
+      </div>
+      <div>
+        <strong>Rule of Thumb:</strong> Always verify cited books were read from <code>_boardroom_distilled/</code>, never recalled from memory.
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    document.querySelectorAll('.toggle-books').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const list = btn.closest('.seat').querySelector('.book-list');
+        const isOpen = list.classList.toggle('open');
+        btn.textContent = isOpen ? 'Hide' : 'Books';
+      });
+    });
+
+    const toggleAllBtn = document.getElementById('toggleAllBtn');
+    let allOpen = false;
+    toggleAllBtn.addEventListener('click', () => {
+      allOpen = !allOpen;
+      document.querySelectorAll('.book-list').forEach((list) => {
+        list.classList.toggle('open', allOpen);
+      });
+      document.querySelectorAll('.toggle-books').forEach((btn) => {
+        btn.textContent = allOpen ? 'Hide' : 'Books';
+      });
+      toggleAllBtn.textContent = allOpen ? 'Hide all books' : 'Show all 67 books';
+    });
+
+    document.querySelectorAll('.copy-btn').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const text = btn.previousElementSibling.textContent;
+        try {
+          await navigator.clipboard.writeText(text);
+          const prev = btn.textContent;
+          btn.textContent = 'Copied';
+          setTimeout(() => { btn.textContent = prev; }, 1400);
+        } catch {
+          btn.textContent = 'Select text';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
