@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/boardroom-banner.svg" alt="The Boardroom — 6 Seats, 67 Distilled Books" width="100%" />
+</p>
+
 # The Boardroom
 
 > **Most AI assistants are polite yes-men.** Ask them to review your architecture, strategy, or negotiation script, and they nod along with generic advice.  

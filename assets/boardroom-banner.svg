@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="title desc">
+  <title id="title">The Boardroom — Executive Decision Council</title>
+  <desc id="desc">Banner showing The Boardroom title and 6 contrasting executive seats arranged around a minimalist boardroom table.</desc>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#12161d" />
+      <stop offset="55%" stop-color="#161f2c" />
+      <stop offset="100%" stop-color="#1d3557" />
+    </linearGradient>
+
+    <radialGradient id="tableGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d4b06a" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#d4b06a" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#d4b06a" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="brassStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3d28f" />
+      <stop offset="50%" stop-color="#d4b06a" />
+      <stop offset="100%" stop-color="#9a6b1f" />
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Card Background -->
+  <rect x="0" y="0" width="1200" height="400" rx="18" fill="url(#bgGrad)" />
+  <rect x="0" y="0" width="1200" height="400" rx="18" fill="url(#grid)" />
+  <rect x="1" y="1" width="1198" height="398" rx="17" fill="none" stroke="url(#brassStroke)" stroke-opacity="0.35" stroke-width="1.5" />
+
+  <!-- Subtle architectural divider glow -->
+  <line x1="680" y1="54" x2="680" y2="346" stroke="#d4b06a" stroke-opacity="0.14" stroke-width="1" />
+
+  <!-- Left Column: Editorial Copy -->
+  <g transform="translate(68, 78)">
+    <!-- Eyebrow Pill -->
+    <rect x="0" y="0" width="352" height="28" rx="14" fill="#d4b06a" fill-opacity="0.12" stroke="#d4b06a" stroke-opacity="0.38" stroke-width="1" />
+    <text x="176" y="18" text-anchor="middle" fill="#e6c687" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" letter-spacing="1.8">EXECUTIVE DECISION COUNCIL · SKILL</text>
+
+    <!-- Main Title -->
+    <text x="0" y="96" fill="#f6f4ef" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-weight="700" letter-spacing="-0.5">The Boardroom</text>
+
+    <!-- Gold accent underline -->
+    <rect x="0" y="114" width="84" height="3" rx="1.5" fill="url(#brassStroke)" />
+
+    <!-- Subtitle -->
+    <text x="0" y="152" fill="#d2d8e2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18.5" font-weight="400">
+      Give your AI a spine—6 contrasting seats backed by
+    </text>
+    <text x="0" y="179" fill="#d2d8e2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18.5" font-weight="400">
+      67 battle-tested books for high-stakes decisions.
+    </text>
+
+    <!-- Metric Pills -->
+    <g transform="translate(0, 212)">
+      <rect x="0" y="0" width="114" height="44" rx="8" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1" />
+      <text x="16" y="27" fill="#f3d28f" font-family="Georgia, serif" font-size="20" font-weight="700">6</text>
+      <text x="36" y="26" fill="#cfd5de" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">SEATS</text>
+
+      <rect x="128" y="0" width="134" height="44" rx="8" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1" />
+      <text x="144" y="27" fill="#f3d28f" font-family="Georgia, serif" font-size="20" font-weight="700">67</text>
+      <text x="176" y="26" fill="#cfd5de" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">BOOKS</text>
+
+      <rect x="276" y="0" width="224" height="44" rx="8" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1" />
+      <text x="292" y="27" fill="#f3d28f" font-family="Georgia, serif" font-size="20" font-weight="700">3</text>
+      <text x="314" y="26" fill="#cfd5de" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">DELIBERATION MODES</text>
+    </g>
+  </g>
+
+  <!-- Right Column: Architectural Boardroom Diagram -->
+  <g>
+    <!-- Soft radial glow -->
+    <circle cx="930" cy="200" r="165" fill="url(#tableGlow)" />
+
+    <!-- Outer orbital ring -->
+    <circle cx="930" cy="200" r="112" fill="none" stroke="#d4b06a" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="4 5" />
+
+    <!-- Tension lines connecting opposing seats -->
+    <line x1="930" y1="88" x2="930" y2="312" stroke="#d4b06a" stroke-opacity="0.25" stroke-width="1.2" />
+    <line x1="833" y1="144" x2="1027" y2="256" stroke="#d4b06a" stroke-opacity="0.25" stroke-width="1.2" />
+    <line x1="1027" y1="144" x2="833" y2="256" stroke="#d4b06a" stroke-opacity="0.25" stroke-width="1.2" />
+
+    <!-- Hexagon linking adjacent seats -->
+    <polygon points="930,88 1027,144 1027,256 930,312 833,256 833,144" fill="none" stroke="#f3d28f" stroke-opacity="0.2" stroke-width="1" />
+
+    <!-- Central Boardroom Table -->
+    <circle cx="930" cy="200" r="56" fill="#0e131b" stroke="url(#brassStroke)" stroke-width="2" />
+    <circle cx="930" cy="200" r="44" fill="none" stroke="#d4b06a" stroke-opacity="0.3" stroke-width="1" />
+    <text x="930" y="196" text-anchor="middle" fill="#f3d28f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9" font-weight="700" letter-spacing="1.4">PRODUCTIVE</text>
+    <text x="930" y="211" text-anchor="middle" fill="#f6f4ef" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9" font-weight="700" letter-spacing="1.4">FRICTION</text>
+
+    <!-- 6 Seat Nodes -->
+    <!-- 1. Top: /strategist -->
+    <circle cx="930" cy="88" r="13" fill="#141c28" stroke="url(#brassStroke)" stroke-width="2" />
+    <circle cx="930" cy="88" r="4.5" fill="#f3d28f" />
+    <text x="930" y="62" text-anchor="middle" fill="#f6f4ef" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">/strategist</text>
+
+    <!-- 2. Top-Right: /cto -->
+    <circle cx="1027" cy="144" r="13" fill="#141c28" stroke="url(#brassStroke)" stroke-width="2" />
+    <circle cx="1027" cy="144" r="4.5" fill="#f3d28f" />
+    <text x="1050" y="148" text-anchor="start" fill="#f6f4ef" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">/cto</text>
+
+    <!-- 3. Bottom-Right: /leader -->
+    <circle cx="1027" cy="256" r="13" fill="#141c28" stroke="url(#brassStroke)" stroke-width="2" />
+    <circle cx="1027" cy="256" r="4.5" fill="#f3d28f" />
+    <text x="1050" y="260" text-anchor="start" fill="#f6f4ef" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">/leader</text>
+
+    <!-- 4. Bottom: /comms -->
+    <circle cx="930" cy="312" r="13" fill="#141c28" stroke="url(#brassStroke)" stroke-width="2" />
+    <circle cx="930" cy="312" r="4.5" fill="#f3d28f" />
+    <text x="930" y="344" text-anchor="middle" fill="#f6f4ef" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">/comms</text>
+
+    <!-- 5. Bottom-Left: /systems -->
+    <circle cx="833" cy="256" r="13" fill="#141c28" stroke="url(#brassStroke)" stroke-width="2" />
+    <circle cx="833" cy="256" r="4.5" fill="#f3d28f" />
+    <text x="810" y="260" text-anchor="end" fill="#f6f4ef" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">/systems</text>
+
+    <!-- 6. Top-Left: /redteam -->
+    <circle cx="833" cy="144" r="13" fill="#141c28" stroke="url(#brassStroke)" stroke-width="2" />
+    <circle cx="833" cy="144" r="4.5" fill="#f3d28f" />
+    <text x="810" y="148" text-anchor="end" fill="#f6f4ef" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">/redteam</text>
+  </g>
+</svg>
